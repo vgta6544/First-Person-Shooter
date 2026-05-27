@@ -1,0 +1,17 @@
+{
+  "short_name": "Slingshot",
+  "name": "Remix: Gemini Slingshot",
+  "icons": [
+    {
+      "src": "https://img.icons8.com/isometric/512/slingshot.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#121212",
+  "theme_color": "#42a5f5",
+  "display": "standalone",
+  "orientation": "portrait"
+}

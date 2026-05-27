@@ -1,0 +1,10 @@
+{
+  "name": "Remix: Gemini Slingshot",
+  "description": "Strategic co-pilot analyzing the board and recommending high-value shots via gesture or touch on desktop and Android mobile.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
